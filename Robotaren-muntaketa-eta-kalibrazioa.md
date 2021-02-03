@@ -20,8 +20,10 @@ Dena muntatzerakoan,servoak konektatu gabe, zihurtatu artikulazio guztiak ondo m
 
 ## 3.Pausua: Kalibrazioa
 Muntaia eta artikulazioak ondo daudenean, Bluetooth modulua configuratu beharko da, 
-
-   |                       Besoa jasota                         |                       Besoa luzatuta                      |
-   | :--------------------------------------------------------: |:---------------------------------------------------------:|
-   | ![](.https://github.com/xabieroiarbide/PacifistaBot/blob/main/Argazkiak/1611818640201.jpg)  | ![](./PacifistaBot/blob/main/Argazkiak/1611818640201.jpg) |
+   |                       Brazo recogido                         |                                                    
+   | :--------------------------------------------------------: | 
+   | ![](github.com/xabieroiarbide/PacifistaBot/blob/main/Argazkiak/1610709638869.jpg) |                                                                      
+<p align="center">
+  <img width="460" height="300" src="https://github.com/xabieroiarbide/PacifistaBot/blob/main/Argazkiak/1610709638869.jpg">
+</p>
 
