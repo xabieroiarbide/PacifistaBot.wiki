@@ -4,7 +4,9 @@
 
 Github-ean STL fitxeroak inprimatu hasi.
 
-![](https://github.com/xabieroiarbide/PacifistaBot/blob/main/Argazkiak/1610709638869.jpg)
+<p align="center">
+  <img width="460" height="300" src="https://github.com/xabieroiarbide/PacifistaBot/blob/main/Argazkiak/1610709638869.jpg">
+</p>
 
 ## 2.Pausua: Muntaia
 Atal honetan 2 zatitan bananduta daude, alde batetik muntai mekanikoa eta bestetik muntai elektronikoa. Bideo onetan [OPRobots](https://github.com/OPRobots) sortutakoa da.
