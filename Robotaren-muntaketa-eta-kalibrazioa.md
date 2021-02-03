@@ -12,7 +12,7 @@ Atal honetan 2 zatitan bananduta daude, alde batetik muntai mekanikoa eta bestet
 [![Botón de video de montaje](../images/pacifista_tutorial_preview_img.jpg)](https://drive.google.com/file/d/10EezfLya-EukxTjCjV9P1Jr0ghWxqBgg/view)
 
 Dena muntatzerakoan,servoak konektatu gabe, zihurtatu artikulazio guztiak ondo mugitzen diren ala ez, bestela, desmontatu eta berriro muntatu edo berriz pieza inprimitu.
-!(https://drive.google.com/drive/folders/16TO3fX-p7HjogjMs_Ndc3j0yJJAG0VX4)
+
 
 ## 3.Pausua: Kalibrazioa
 Muntaia eta artikulazioak ondo daudenean, Progra 
