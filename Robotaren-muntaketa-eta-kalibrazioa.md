@@ -5,7 +5,7 @@
 Github-ean STL fitxeroak inprimatu hasi.
 
 <p align="center">
-  <img width="360" height="200" src="https://github.com/xabieroiarbide/PacifistaBot/blob/main/Argazkiak/1610709638869.jpg">
+  <img width="460" height="300" src="https://github.com/xabieroiarbide/PacifistaBot/blob/main/Argazkiak/1610709638869.jpg">
 </p>
 
 ## 2.Pausua: Muntaia
@@ -25,7 +25,7 @@ Muntaia eta artikulazioak ondo daudenean, Bluetooth modulua configuratu beharko 
 
 
 <p align="center">
-  <img width="460" height="300" src="https://github.com/xabieroiarbide/PacifistaBot/blob/main/Argazkiak/1611818640201.jpg">
+  <img width="360" height="200" src="https://github.com/xabieroiarbide/PacifistaBot/blob/main/Argazkiak/1611818640201.jpg">
 </p>
 
 <p align="center"> Besoa jasota
