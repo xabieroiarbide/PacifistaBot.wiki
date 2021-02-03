@@ -10,10 +10,8 @@ Github-ean STL fitxeroak inprimatu hasi.
 
 ## 2.Pausua: Muntaia
 Atal honetan 2 zatitan bananduta daude, alde batetik muntai mekanikoa eta bestetik muntai elektronikoa. Bideo onetan [OPRobots](https://github.com/OPRobots) sortutakoa da.
+[![Botón de video de montaje](https://github.com/xabieroiarbide/PacifistaBot/blob/main/Argazkiak/pacifista_tutorial_preview_img.jpg)](https://drive.google.com/file/d/10EezfLya-EukxTjCjV9P1Jr0ghWxqBgg/view)
 
-<p align="center">
-  <img width="460" height="300" src="https://drive.google.com/file/d/10EezfLya-EukxTjCjV9P1Jr0ghWxqBgg/view">
-</p>
 
 Dena muntatzerakoan,servoak konektatu gabe, zihurtatu artikulazio guztiak ondo mugitzen diren ala ez, bestela, desmontatu eta berriro muntatu edo berriz pieza inprimitu egingo da.
 
