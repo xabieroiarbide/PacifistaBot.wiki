@@ -32,5 +32,15 @@ Dena muntatzerakoan,servoak konektatu gabe, zihurtatu artikulazio guztiak ondo m
 ## 3.Pausua: Kalibrazioa
 Muntaia eta artikulazioak ondo daudenean, Bluetooth modulua configuratu beharko da, eta [Servoen kalibrazio program-arekin](https://github.com/xabieroiarbide/PacifistaBot/blob/main/Arduino/Servoen%20Kalibrazioa/Servoen%20kalibrazio%20program) guk nahi dugun artikulazio limiteak jarri ahalko dira.Bestalde, mugikorrarekin aginduak emango diogu robotari [Bluetooth Elektronics](https://www.keuwl.com/apps/bluetoothelectronics/) (Play Store-an dago ere) APP-aren bidez.
 
+<p align="center">
+  <img width="360" height="200" src="https://github.com/xabieroiarbide/PacifistaBot/blob/main/Argazkiak/Servo1_bluetooth.jpg">
+</p>
+Argazki honetan ikusten dugunez,LiFe bateria PCB plakari elikatuta dagoela eta A0 pin-ean konektatuta dagoela.
+
+<p align="center">
+  <img width="360" height="200" src="https://github.com/xabieroiarbide/PacifistaBot/blob/main/Argazkiak/Movil_app_1servo.png">
+</p>
+Gohiko irudian mugikorran APP-ean panel bat sortu eta kalibratzen dugu.
+##4.Pausua:
 
 
