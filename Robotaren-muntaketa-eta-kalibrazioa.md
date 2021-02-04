@@ -45,6 +45,7 @@ Argazki honetan ikusten dugunez,LiFe bateria PCB plakari elikatuta dagoela eta A
 
 Gohiko irudian mugikorran APP-ean panel bat sortu eta kalibratzen dugu.
 
-## 4.Pausua:
+## 4.Pausua: Robotaren diagrama eta 
+
 
 
