@@ -58,6 +58,7 @@ Argazki honetan ikusten dugunez,LiFe bateria PCB plakari elikatuta dagoela eta A
 
 Gohiko irudian mugikorran APP-ean panel bat sortu eta kalibratzen dugu.
 
+
 ## 5.Pausua: Servomotoreak konektatu
 Pausu honetan 12 servomotoreak plakara konektatzen dugu argazkietan bezala.
  
@@ -69,3 +70,7 @@ Pausu honetan 12 servomotoreak plakara konektatzen dugu argazkietan bezala.
   <img width="360" height="350" src="https://github.com/xabieroiarbide/PacifistaBot/blob/main/Argazkiak/PinerServosPCB.png">
 </p>
 
+
+## 6.Pasua: Programa nagusia 
+
+Programa honetan 3 liburutegi izan behar ditu (Octosnake, Wire y Servo)
