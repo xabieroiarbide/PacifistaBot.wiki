@@ -62,10 +62,10 @@ Gohiko irudian mugikorran APP-ean panel bat sortu eta kalibratzen dugu.
 Pausu honetan 12 servomotoreak plakara konektatzen dugu argazkietan bezala.
  
 <p align="center">
-  <img width="360" height="200" src="https://github.com/xabieroiarbide/PacifistaBot/blob/main/Argazkiak/ServosRobot.png">
+  <img width="360" height="350" src="https://github.com/xabieroiarbide/PacifistaBot/blob/main/Argazkiak/ServosRobot.png">
 </p>
 
 <p align="center">
-  <img width="360" height="400" src="https://github.com/xabieroiarbide/PacifistaBot/blob/main/Argazkiak/PinerServosPCB.png">
+  <img width="360" height="350" src="https://github.com/xabieroiarbide/PacifistaBot/blob/main/Argazkiak/PinerServosPCB.png">
 </p>
 
