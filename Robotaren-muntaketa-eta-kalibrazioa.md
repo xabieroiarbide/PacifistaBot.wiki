@@ -30,7 +30,7 @@ Dena muntatzerakoan,servoak konektatu gabe, zihurtatu artikulazio guztiak ondo m
  
 
 ## 3.Pausua: Kalibrazioa
-Muntaia eta artikulazioak ondo daudenean, Bluetooth modulua configuratu beharko da, 
+Muntaia eta artikulazioak ondo daudenean, Bluetooth modulua configuratu beharko da, eta  
 
 
 
