@@ -32,11 +32,11 @@ Dena muntatzerakoan,servoak konektatu gabe, zihurtatu artikulazio guztiak ondo m
 ## 3.Pausua: Robotaren eskema elektrikoa eta bloke diagrama
 
 Hona hemen, robotaren bloke diagrama eta eskema elektrikoa.
-<p align="centre">
+<p align="center">
   <img width="360" height="200" src="https://github.com/xabieroiarbide/PacifistaBot/blob/main/Argazkiak/eskema.PNG">
 </p>
 
-<p align="centre">
+<p align="center">
   <img width="360" height="200" src="https://github.com/xabieroiarbide/PacifistaBot/blob/main/Argazkiak/Bloke%20diagrama.PNG">
 </p>
 
