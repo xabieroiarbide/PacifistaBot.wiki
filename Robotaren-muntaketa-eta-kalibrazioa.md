@@ -33,8 +33,12 @@ Dena muntatzerakoan,servoak konektatu gabe, zihurtatu artikulazio guztiak ondo m
 
 Hona hemen, robotaren bloke diagrama eta eskema elektrikoa.
 <p align="left">
-  <img width="360" height="200" src="https://github.com/xabieroiarbide/PacifistaBot/blob/main/Muntaia/Muntai%20elektronikoa/PacifistaBot%20eskema.pdf">
+  <img width="360" height="200" src="https://github.com/xabieroiarbide/PacifistaBot/blob/main/Argazkiak/eskema.PNG">
 </p>
+<p align="right">
+  <img width="360" height="200" src="https://github.com/xabieroiarbide/PacifistaBot/blob/main/Argazkiak/Bloke%20diagrama.PNG">
+</p>
+
 
 
 ## 4.Pausua: Kalibrazioa
