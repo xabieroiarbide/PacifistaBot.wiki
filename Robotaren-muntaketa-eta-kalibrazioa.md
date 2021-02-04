@@ -29,7 +29,16 @@ Dena muntatzerakoan,servoak konektatu gabe, zihurtatu artikulazio guztiak ondo m
 </p>
  
 
-## 3.Pausua: Kalibrazioa
+## 3.Pausua: Robotaren eskema elektrikoa eta bloke diagrama
+
+Hona hemen, robotaren bloke diagrama eta eskema elektrikoa.
+<p align="left">
+  <img width="360" height="200" src="https://github.com/xabieroiarbide/PacifistaBot/blob/main/Muntaia/Muntai%20elektronikoa/PacifistaBot%20eskema.pdf">
+</p>
+
+
+## 4.Pausua: Kalibrazioa
+
 Muntaia eta artikulazioak ondo daudenean, Bluetooth modulua configuratu beharko da, eta [Servoen kalibrazio program-arekin](https://github.com/xabieroiarbide/PacifistaBot/blob/main/Arduino/Servoen%20Kalibrazioa/Servoen%20kalibrazio%20program) guk nahi dugun artikulazio limiteak jarri ahalko dira.Bestalde, mugikorrarekin aginduak emango diogu robotari [Bluetooth Elektronics](https://www.keuwl.com/apps/bluetoothelectronics/) (Play Store-an dago ere) APP-aren bidez.
 
 <p align="center">
@@ -45,7 +54,6 @@ Argazki honetan ikusten dugunez,LiFe bateria PCB plakari elikatuta dagoela eta A
 
 Gohiko irudian mugikorran APP-ean panel bat sortu eta kalibratzen dugu.
 
-## 4.Pausua: Robotaren diagrama eta 
 
 
 
