@@ -35,7 +35,9 @@ Muntaia eta artikulazioak ondo daudenean, Bluetooth modulua configuratu beharko 
 <p align="center">
   <img width="360" height="200" src="https://github.com/xabieroiarbide/PacifistaBot/blob/main/Argazkiak/Servo1_bluetooth.jpg">
 </p>
+
 Argazki honetan ikusten dugunez,LiFe bateria PCB plakari elikatuta dagoela eta A0 pin-ean konektatuta dagoela.
+
 
 <p align="center">
   <img width="360" height="200" src="https://github.com/xabieroiarbide/PacifistaBot/blob/main/Argazkiak/Movil_app_1servo.png">
@@ -43,6 +45,6 @@ Argazki honetan ikusten dugunez,LiFe bateria PCB plakari elikatuta dagoela eta A
 
 Gohiko irudian mugikorran APP-ean panel bat sortu eta kalibratzen dugu.
 
-##4.Pausua:
+## 4.Pausua:
 
 
