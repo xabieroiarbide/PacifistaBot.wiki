@@ -43,7 +43,7 @@ Hona hemen, robotaren [Bloke diagrama](https://github.com/xabieroiarbide/Pacifis
 
 ## 4.Pausua: Kalibrazioa
 
-Muntaia eta artikulazioak ondo daudenean, Bluetooth modulua configuratu beharko da, eta [Servoen kalibrazio program-arekin](https://github.com/xabieroiarbide/PacifistaBot/blob/main/Arduino/Servoen%20Kalibrazioa/Servoen%20kalibrazio%20program) guk nahi dugun artikulazio limiteak jarri ahalko dira.Bestalde, mugikorrarekin aginduak emango diogu robotari [Bluetooth Elektronics](https://www.keuwl.com/apps/bluetoothelectronics/) (Play Store-an dago ere) APP-aren bidez.
+Muntaia eta artikulazioak ondo daudenean, Bluetooth modulua configuratu beharko da, eta [Servoen kalibrazio program-arekin](https://github.com/xabieroiarbide/PacifistaBot/blob/main/Arduino/Servoen%20Kalibrazioa/Servoen%20kalibrazio%20program)(GOGORATU! servoak kalibratzeko banaka kalibratu egin behar dira) guk nahi dugun artikulazio limiteak jarri ahalko dira.Bestalde, mugikorrarekin aginduak emango diogu robotari [Bluetooth Elektronics](https://www.keuwl.com/apps/bluetoothelectronics/) (Play Store-an dago ere) APP-aren bidez.
 
 <p align="center">
   <img width="360" height="200" src="https://github.com/xabieroiarbide/PacifistaBot/blob/main/Argazkiak/Servo1_bluetooth.jpg">
@@ -58,6 +58,12 @@ Argazki honetan ikusten dugunez,LiFe bateria PCB plakari elikatuta dagoela eta A
 
 Gohiko irudian mugikorran APP-ean panel bat sortu eta kalibratzen dugu.
 
+## 5.Pausua: Servomotoreak konektatu
+Pausu honetan 12 servomotoreak plakara konektatzen dugu argazkietan bezala.
+ 
+<p align="center">
+  <img width="360" height="200" src="https://github.com/xabieroiarbide/PacifistaBot/blob/main/Argazkiak/Servo1_bluetooth.jpg">
+</p>
 
 
 
