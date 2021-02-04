@@ -2,7 +2,7 @@
 
 ## 1.Pausua: 3D-ko piezak inprimatu.
 
-Github-ean STL fitxeroak inprimatu hasi.
+Github-ean STL fitxeroak inprimatzen hasi.
 
 <p align="center">
   <img width="460" height="300" src="https://github.com/xabieroiarbide/PacifistaBot/blob/main/Argazkiak/1610709638869.jpg">
