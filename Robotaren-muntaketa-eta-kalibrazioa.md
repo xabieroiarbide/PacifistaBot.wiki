@@ -66,6 +66,6 @@ Pausu honetan 12 servomotoreak plakara konektatzen dugu argazkietan bezala.
 </p>
 
 <p align="center">
-  <img width="360" height="200" src="https://github.com/xabieroiarbide/PacifistaBot/blob/main/Argazkiak/PinerServosPCB.png">
+  <img width="360" height="400" src="https://github.com/xabieroiarbide/PacifistaBot/blob/main/Argazkiak/PinerServosPCB.png">
 </p>
 
