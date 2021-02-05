@@ -31,13 +31,13 @@ Dena muntatzerakoan,servoak konektatu gabe, zihurtatu artikulazio guztiak ondo m
 
 ## 3.Pausua: Robotaren eskema elektrikoa eta bloke diagrama
 
-Hona hemen, robotaren [Bloke diagrama](https://github.com/xabieroiarbide/PacifistaBot/blob/main/Argazkiak/Bloke%20diagrama.PNG) eta [eskema elektrikoa](https://github.com/xabieroiarbide/PacifistaBot/blob/main/Argazkiak/eskema.PNG).
+Hona hemen, robotaren [Bloke diagrama](https://github.com/xabieroiarbide/PacifistaBot/blob/main/Muntaia/Muntai%20elektronikoa/Bloke%20diagrama.png) eta [eskema elektrikoa](https://github.com/xabieroiarbide/PacifistaBot/blob/main/Argazkiak/eskema.PNG).
 <p align="center">
   <img width="360" height="200" src="https://github.com/xabieroiarbide/PacifistaBot/blob/main/Argazkiak/eskema.PNG">
 </p>
 
 <p align="center">
-  <img width="360" height="200" src="https://github.com/xabieroiarbide/PacifistaBot/blob/main/Argazkiak/Bloke%20diagrama.PNG">
+  <img width="360" height="200" src="https://github.com/xabieroiarbide/PacifistaBot/blob/main/Muntaia/Muntai%20elektronikoa/Bloke%20diagrama.png">
 </p>
 
 
