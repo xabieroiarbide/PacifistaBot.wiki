@@ -49,7 +49,7 @@ Muntaia eta artikulazioak ondo daudenean, Bluetooth modulua configuratu beharko 
   <img width="360" height="200" src="https://github.com/xabieroiarbide/PacifistaBot/blob/main/Argazkiak/Servo1_bluetooth.jpg">
 </p>
 
-Argazki honetan ikusten dugunez,LiFe bateria PCB plakari elikatuta dagoela eta A0 pin-ean konektatuta dagoela.
+Argazki honetan ikusten dugunez, LiFe bateria PCB plakari elikatuta dagoela eta A0 pin-ean konektatuta dagoela.
 
 
 <p align="center">
