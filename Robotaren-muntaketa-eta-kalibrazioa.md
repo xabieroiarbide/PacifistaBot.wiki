@@ -73,7 +73,7 @@ Pausu honetan 12 servomotoreak plakara konektatzen dugu argazkietan bezala.
 
 ## 6.Pasua: Programa nagusia 
 
-Programa honetan 3 liburutegi izan behar ditu ([Octosnake](https://github.com/xabieroiarbide/PacifistaBot/tree/main/Arduino/Programa%20printzipala/lib), Wire y Servo) Arduino programan. [Programa orokorrean](https://github.com/xabieroiarbide/PacifistaBot/tree/main/Arduino/Programa%20printzipala/src) 5 azpi programa daude (Main, Comunicaciones, Init, Movimientos eta Servocontrol) Main kargatzerakoan irikiko dira. Irikitzerakoan Init azpiprogramara joango gara eta hor 12 servoko posizioak jarriko ditugu lehen ateratako (kalibrazio programan)servo bakoitzeko 3 egoerak.
+Programa honetan 3 liburutegi izan behar ditu ([Octosnake](https://github.com/xabieroiarbide/PacifistaBot/tree/main/Arduino/Programa%20printzipala/lib), Wire y Servo) Arduino programan. [Programa orokorrean](https://github.com/xabieroiarbide/PacifistaBot/tree/main/Arduino/Programa%20printzipala/src) 5 azpi programa daude (Main, Comunicaciones, Init, Movimientos eta Servocontrol) Main kargatzerakoan irikiko dira. Irikitzerakoan Init azpiprogramara joango gara eta hor 12 servoko posizioak jarriko ditugu lehen ateratako (kalibrazio programan) servo bakoitzeko 3 egoerak.
 
 Ondoren Movimientos azpiprogramara joango gara, eta robotare hasierako posizioa jarriko dugu, eta posicion_hombros eta switch/Case funtzioetan servoak sorbalda aurrera eta atzera definitzeko balio dute.
 
