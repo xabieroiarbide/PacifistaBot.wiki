@@ -56,7 +56,7 @@ Argazki honetan ikusten dugunez, LiFe bateria PCB plakari elikatuta dagoela eta 
   <img width="360" height="200" src="https://github.com/xabieroiarbide/PacifistaBot/blob/main/Argazkiak/Movil_app_1servo.png">
 </p>
 
-Gohiko irudian mugikorran APP-ean panel bat sortu eta kalibratzen dugu.
+Gohiko irudian mugikorran App-ean panel bat sortu eta kalibratzen dugu.
 
 
 ## 5.Pausua: Servomotoreak konektatu
